@@ -1,0 +1,19 @@
+bai_1_null_safety.dart
+Xin chào Dart! Năm 2026, pi = 3.14159
+Bí danh: (chưa có)
+Độ dài bí danh: null
+
+bai_2_bmi.dart
+BMI = 20.8 → Bình thường
+Đổi thứ tự tham số: 20.8
+
+bai_3_danh_sach.dart
+Điểm TB: 6.90; đạt: [7.5, 8.5, 9.0, 5.5]
+
+bai_4_lop_sinh_vien.dart
+221A010953 – Trịnh Thanh Toàn – 8.7 (Giỏi)
+2201234568 – Trần Thị B – 6.4 (Trung bình)
+
+bai_5_thong_ke.dart
+{Giỏi: 1, Trung bình: 1}
+

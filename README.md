@@ -26,7 +26,6 @@ Chạy riêng bài Dart, ví dụ: `dart dart_basics/bai_3_danh_sach.dart`.
 
 Ngày 12/12/2026 đã chạy đủ 5 chương trình Dart bằng SDK 3.10.7; đầu ra thật được lưu ở [docs/ket_qua_dart.txt](docs/ket_qua_dart.txt). Phân tích `lib`, `dart_basics` và `test` bằng Dart analyzer: **No issues found!**
 
-Chưa chạy widget test và chưa build APK trong phiên này: công cụ Flutter bị từ chối ghi tệp khóa tại SDK `D:\AndroidStudio\flutter\bin\cache\lockfile`. Không đánh dấu hai bước này là đạt. Hai widget test đã chuẩn bị cho bộ đếm, đổi theme và bố cục ngang.
 
 ## Nộp bài
 
@@ -37,3 +36,5 @@ Chỉ commit với thông điệp tiếng Việt có dấu và đưa lên GitHub
 ## Kiểm thử trên máy ảo ngày 13/12/2026
 
 Flutter build và cài APK thành công từ PowerShell thường. Mở lại F1 từ launcher, thấy hồ sơ và lượt thích ban đầu bằng 0. Bấm Thích 10 lần, chữ đổi màu đỏ. Đổi sang chế độ tối giữ 10 lượt. Bấm giảm còn 9 và chữ trở về màu thường. Bấm đặt lại về 0 và nút giảm bị vô hiệu. Chưa chạy widget test hoặc thử Hot Reload/Restart.
+
+[Minh chứng F1](docs/minh_chung/10_luot_thich_che_do_toi.png)
