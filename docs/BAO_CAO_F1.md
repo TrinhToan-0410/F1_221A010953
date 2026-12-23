@@ -30,15 +30,15 @@ Hai bài nâng cao: NC1 chuyển sáng/tối và NC4 tách file thẻ hồ sơ.
 
 ## Thí nghiệm Hot Reload và Hot Restart
 
-Các kết quả dưới đây là dự kiến để đối chiếu, **chưa phải quan sát chạy app thực tế**.
+Đã thực hiện ngày 23/12/2026 trên Medium Phone API 37.1 bằng `flutter run`, phím `r`/`R` và thao tác UI thật. Bản thử có applicationId/namespace riêng `.remaining`; mã dự án chính vẫn khởi tạo lượt thích bằng 0. Xem [chi tiết và ảnh](KIEM_THU_BO_SUNG_2026-12-23.md).
 
 | Thao tác | Dự kiến | Thực tế |
 | --- | --- | --- |
-| Bấm Thích 5 lần | Hiện 5 lượt thích | Chưa thử trên thiết bị |
-| Đổi seedColor và Hot Reload | Giữ 5; màu giao diện đổi | Chưa thử |
-| Đổi giá trị khởi tạo likes từ 0 thành 3 rồi Hot Reload | State đang tồn tại vẫn giữ 5 | Chưa thử |
-| Hot Restart | State mới có giá trị khởi tạo 3 | Chưa thử |
-| Xoay màn hình máy ảo | State Flutter thường được giữ vì FlutterActivity khai báo xử lý đổi cấu hình | Chưa thử |
+| Bấm Thích 5 lần | Hiện 5 lượt thích | Đạt: 5 |
+| Đổi seedColor và Hot Reload | Giữ 5; màu giao diện đổi | Đạt: indigo → deepOrange, vẫn 5 |
+| Đổi giá trị khởi tạo likes từ 0 thành 3 rồi Hot Reload | State đang tồn tại vẫn giữ 5 | Đạt: vẫn 5 |
+| Hot Restart | State mới có giá trị khởi tạo 3 | Đạt: về 3 |
+| Xoay màn hình máy ảo | State Flutter thường được giữ vì FlutterActivity khai báo xử lý đổi cấu hình | Đạt: xoay ngang vẫn 3; đã trả cấu hình xoay về ban đầu |
 
 Sau thí nghiệm cần trả seedColor về indigo và giá trị khởi tạo lượt thích về 0.
 
@@ -54,9 +54,9 @@ Sau thí nghiệm cần trả seedColor về indigo và giá trị khởi tạo 
 
 - Đã định dạng 8 file Dart và chạy phân tích mã: **No issues found!**
 - Đã chạy thật 5 bài Dart; lưu đầu ra văn bản.
-- Còn ảnh flutter doctor, ảnh app có ít nhất 10 lượt thích, bảng quan sát thực tế, báo cáo Word/PDF và video tối đa 2 phút có giọng thuyết minh.
-- Repo dự kiến: Public `F1_221A010953`, nộp link qua Google Classroom, thay cho `.zip`.
+- Bảng Hot Reload/Restart đã có kết quả thật và ảnh trong tài liệu bổ sung. Còn ảnh flutter doctor/console, ảnh app có ít nhất 10 lượt thích, báo cáo Word/PDF và video tối đa 2 phút có giọng thuyết minh.
+- Repo Public: `F1_221A010953`.
 
 ## Kiểm thử trên máy ảo ngày 13/12/2026
 
-Flutter build và cài APK thành công từ PowerShell thường. Mở lại F1 từ launcher, thấy hồ sơ và lượt thích ban đầu bằng 0. Bấm Thích 10 lần, chữ đổi màu đỏ. Đổi sang chế độ tối giữ 10 lượt. Bấm giảm còn 9 và chữ trở về màu thường. Bấm đặt lại về 0 và nút giảm bị vô hiệu. Chưa chạy widget test hoặc thử Hot Reload/Restart.
+Flutter build và cài APK thành công từ PowerShell thường. Mở lại F1 từ launcher, thấy hồ sơ và lượt thích ban đầu bằng 0. Bấm Thích 10 lần, chữ đổi màu đỏ. Đổi sang chế độ tối giữ 10 lượt. Bấm giảm còn 9 và chữ trở về màu thường. Bấm đặt lại về 0 và nút giảm bị vô hiệu. Tại thời điểm 13/12 chưa chạy widget test/Hot Reload; các lượt sau đã có 2 widget test đạt và thí nghiệm Reload/Restart ngày 23/12 ở phần trên.
